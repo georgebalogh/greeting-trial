@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/GreetingTrial.Common/GreetingTrial.Common.csproj" />
+    <Project Path="backend/GreetingTrial.Greetings/GreetingTrial.Greetings.csproj" />
+    <Project Path="backend/GreetingTrial.Host/GreetingTrial.Host.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GreetingTrial.Tests/GreetingTrial.Tests.csproj" />
+  </Folder>
+</Solution>
